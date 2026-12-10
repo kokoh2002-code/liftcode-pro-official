@@ -1,0 +1,15 @@
+{
+  "build_number": 1,
+  "latest_version": "1.0.0",
+  "subscription_enabled": false,
+  "android_url": "https://play.google.com/store/apps/details?id=com.readytech.liftcodepro",
+  "ios_url": "https://apps.apple.com/",
+  "changelog": {
+    "ar": "تحديث ضخم جديد لتطبيق LiftCode Pro من ReadyTech Systems! تم إضافة قواعد بيانات ماركات جديدة (Still • Hyster) وميزات PRO.",
+    "en": "Major LiftCode Pro Update by ReadyTech Systems! Added new forklift brands (Still & Hyster) and PRO features.",
+    "de": "Großes LiftCode Pro Update von ReadyTech Systems! Neue Staplermarken (Still & Hyster) hinzugefügt.",
+    "es": "¡Gran actualización de LiftCode Pro por ReadyTech Systems! Nuevas marcas añadidas (Still y Hyster).",
+    "fr": "Mise à jour majeure LiftCode Pro par ReadyTech Systems ! Nouvelles marques Still & Hyster ajoutées.",
+    "tr": "ReadyTech Systems LiftCode Pro Büyük Güncelleme! Still ve Hyster markaları eklendi."
+  }
+}
